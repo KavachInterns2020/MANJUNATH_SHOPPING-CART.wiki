@@ -4,18 +4,18 @@ Online shopping system is the process of buying goods and services from a seller
 
 # Features of Online Shopping system
 
-Secure registration and profile management facilities for Customers.
+* Secure registration and profile management facilities for Customers.
 
-Browsing through the e-Mall to see the items that are there in each category of products like Apparel, Kitchen accessories, Bath accessories, Food items, etc.
+* Browsing through the e-Mall to see the items that are there in each category of products like Apparel, Kitchen accessories, Bath accessories, Food items, etc.
 
-On-site search filters Ability to reduce the results of a search results page to a smaller assortment.
+* On-site search filters Ability to reduce the results of a search results page to a smaller assortment.
 
 # Additional Features of Online Shopping
 
-A secured mechanism for checking out from the Shop( Credit card verification mechanism). Quick updates are given to customers about the Recent Items in the Shop.
-Easy comparison of prices of different products present in the application.
-User-friendly interface.
-Customers can easily give reviews of all the products.
+* A secured mechanism for checking out from the Shop( Credit card verification mechanism). Quick updates are given to customers about the Recent Items in the Shop.
+* Easy comparison of prices of different products present in the application.
+* User-friendly interface.
+* Customers can easily give reviews of all the products.
 # UML diagram features
 
 The UML diagram depicts the different stages. Here a customer needs to register first or if he/she already has an account then they can sign in to the portal and can explore the products. After selecting the required item customer can then add it to the cart and check out and once again verify the details of the item and move on to the payment section. After the payment, an email related to his/her order details and order status is sent for the customers. Admin of the online shopping system can deal with order and content management, product management, etc.
